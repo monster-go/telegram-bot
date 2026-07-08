@@ -1,0 +1,100 @@
+[2025-11-24 19:47:46] [INFO] Telegram机器人初始化完成
+[2025-11-24 19:47:46] [INFO] 正在启动Telegram机器人...
+[2025-11-24 19:47:46] [INFO] 使用轮询模式启动机器人
+[2025-11-24 19:48:16] [ERROR] 轮询过程中发生错误: cURL错误: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-11-24 19:50:17] [INFO] Telegram机器人初始化完成
+[2025-11-24 19:50:17] [INFO] 正在启动Telegram机器人...
+[2025-11-24 19:50:17] [INFO] 使用轮询模式启动机器人
+[2025-11-24 19:50:47] [ERROR] 轮询过程中发生错误: cURL错误: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-11-25 14:49:42] [INFO] Telegram机器人初始化完成
+[2025-11-25 14:49:42] [INFO] 正在启动Telegram机器人...
+[2025-11-25 14:49:42] [INFO] 使用轮询模式启动机器人
+[2025-11-25 14:50:04] [DEBUG] 收到更新: {"update_id":754656225,"message":{"message_id":1,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764053403,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-11-25 14:50:04] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-11-25 14:50:14] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 14:50:19] [DEBUG] 收到更新: {"update_id":754656225,"message":{"message_id":1,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764053403,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-11-25 14:50:19] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-11-25 14:54:46] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:01:18] [DEBUG] 收到更新: {"update_id":754656226,"message":{"message_id":3,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764054077,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-11-25 15:01:18] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-11-25 15:14:53] [INFO] Telegram机器人初始化完成
+[2025-11-25 15:14:53] [INFO] 正在启动Telegram机器人...
+[2025-11-25 15:14:53] [INFO] 使用轮询模式启动机器人
+[2025-11-25 15:17:14] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:17:30] [INFO] Telegram机器人初始化完成
+[2025-11-25 15:17:30] [INFO] 正在启动Telegram机器人...
+[2025-11-25 15:17:30] [INFO] 使用轮询模式启动机器人
+[2025-11-25 15:23:17] [INFO] Telegram机器人初始化完成
+[2025-11-25 15:23:17] [INFO] 正在启动Telegram机器人...
+[2025-11-25 15:23:17] [INFO] 使用轮询模式启动机器人
+[2025-11-25 15:24:23] [DEBUG] 收到更新: {"update_id":754656227,"message":{"message_id":5,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764055463,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-11-25 15:24:23] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-11-25 15:30:29] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:34:02] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:38:40] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:44:49] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:45:04] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:49:45] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 15:56:34] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-11-25 16:00:06] [ERROR] 轮询过程中发生错误: cURL错误: SSL connection timeout
+[2025-12-02 18:38:22] [INFO] Telegram机器人初始化完成
+[2025-12-02 18:38:22] [INFO] 正在启动Telegram机器人...
+[2025-12-02 18:38:22] [INFO] 使用轮询模式启动机器人
+[2025-12-02 18:42:54] [INFO] Telegram机器人初始化完成
+[2025-12-02 18:42:54] [INFO] 正在启动Telegram机器人...
+[2025-12-02 18:42:54] [INFO] 使用轮询模式启动机器人
+[2025-12-02 18:43:09] [DEBUG] 收到更新: {"update_id":754656228,"message":{"message_id":7,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764672189,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-02 18:43:09] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-02 18:43:09] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-02 18:43:10] [INFO] 成功调用API并发送欢迎消息
+[2025-12-02 18:43:21] [DEBUG] 收到更新: {"update_id":754656229,"message":{"message_id":9,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764672201,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 18:43:21] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:01:54] [DEBUG] 收到更新: {"update_id":754656230,"message":{"message_id":11,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764673314,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-02 19:01:54] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-02 19:01:54] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-02 19:01:55] [INFO] 成功调用API并发送欢迎消息
+[2025-12-02 19:07:29] [DEBUG] 收到更新: {"update_id":754656231,"message":{"message_id":13,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764673648,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 19:07:29] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:08:08] [INFO] Telegram机器人初始化完成
+[2025-12-02 19:08:08] [INFO] 正在启动Telegram机器人...
+[2025-12-02 19:08:08] [INFO] 使用轮询模式启动机器人
+[2025-12-02 19:08:09] [DEBUG] 收到更新: {"update_id":754656232,"message":{"message_id":15,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764673670,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-02 19:08:09] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-02 19:08:09] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-02 19:08:11] [INFO] 成功调用API并发送欢迎消息
+[2025-12-02 19:08:11] [DEBUG] 收到更新: {"update_id":754656233,"message":{"message_id":16,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764673677,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 19:08:11] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:36:10] [DEBUG] 收到更新: {"update_id":754656234,"message":{"message_id":19,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764675370,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 19:36:10] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:37:54] [INFO] Telegram机器人初始化完成
+[2025-12-02 19:37:54] [INFO] 正在启动Telegram机器人...
+[2025-12-02 19:37:54] [INFO] 使用轮询模式启动机器人
+[2025-12-02 19:38:01] [DEBUG] 收到更新: {"update_id":754656235,"message":{"message_id":21,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764675481,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 19:38:01] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:46:01] [INFO] Telegram机器人初始化完成
+[2025-12-02 19:46:01] [INFO] 正在启动Telegram机器人...
+[2025-12-02 19:46:01] [INFO] 使用轮询模式启动机器人
+[2025-12-02 19:46:13] [DEBUG] 收到更新: {"update_id":754656236,"message":{"message_id":23,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764675973,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-02 19:46:13] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-02 19:46:13] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-02 19:46:15] [INFO] 成功调用API并发送欢迎消息
+[2025-12-02 19:46:17] [DEBUG] 收到更新: {"update_id":754656237,"message":{"message_id":25,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764675977,"text":"\/help","entities":[{"offset":0,"length":5,"type":"bot_command"}]}}
+[2025-12-02 19:46:17] [INFO] 收到消息 - 用户: M (7114051961), 内容: /help
+[2025-12-02 19:46:21] [DEBUG] 收到更新: {"update_id":754656238,"message":{"message_id":27,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764675981,"text":"\/health","entities":[{"offset":0,"length":7,"type":"bot_command"}]}}
+[2025-12-02 19:46:21] [INFO] 收到消息 - 用户: M (7114051961), 内容: /health
+[2025-12-02 19:48:02] [INFO] Telegram机器人初始化完成
+[2025-12-02 19:48:02] [INFO] 正在启动Telegram机器人...
+[2025-12-02 19:48:02] [INFO] 使用轮询模式启动机器人
+[2025-12-02 19:48:06] [DEBUG] 收到更新: {"update_id":754656239,"message":{"message_id":29,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1764676085,"text":"\/health","entities":[{"offset":0,"length":7,"type":"bot_command"}]}}
+[2025-12-02 19:48:06] [INFO] 收到消息 - 用户: M (7114051961), 内容: /health
+[2025-12-08 18:20:38] [INFO] Telegram机器人初始化完成
+[2025-12-08 18:20:38] [INFO] 正在启动Telegram机器人...
+[2025-12-08 18:20:38] [INFO] 使用轮询模式启动机器人
+[2025-12-08 18:20:39] [DEBUG] 收到更新: {"update_id":754656254,"message":{"message_id":59,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1765177380,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-08 18:20:39] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-08 18:20:39] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-08 18:20:40] [INFO] 成功调用API并发送欢迎消息
+[2025-12-08 18:20:40] [DEBUG] 收到更新: {"update_id":754656255,"message":{"message_id":60,"from":{"id":7114051961,"is_bot":false,"first_name":"M","last_name":"F","username":"mmmfffw","language_code":"zh-hans"},"chat":{"id":7114051961,"first_name":"M","last_name":"F","username":"mmmfffw","type":"private"},"date":1765183185,"text":"\/start","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}
+[2025-12-08 18:20:40] [INFO] 收到消息 - 用户: M (7114051961), 内容: /start
+[2025-12-08 18:20:40] [INFO] 处理start命令 - 用户: M (7114051961)
+[2025-12-08 18:20:42] [INFO] 成功调用API并发送欢迎消息
